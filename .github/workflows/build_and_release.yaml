@@ -74,7 +74,7 @@ jobs:
         working-directory: aseprite
         shell: pwsh
         run: |
-          choco install wget -y --no-progress
+          choco install wget unzip -y --no-progress
           Invoke-WebRequest -Uri https://github.com/aseprite/skia/releases/download/m124-08a5439a6b/Skia-Windows-Release-x64.zip -OutFile Skia-Windows-Release-x64.zip
           Expand-Archive -Path Skia-Windows-Release-x64.zip -DestinationPath skia
       - name: Install Skia (Linux/macOS)
